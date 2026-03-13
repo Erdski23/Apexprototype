@@ -1,0 +1,59 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#111;
+color:white;
+}
+
+header{
+background:#c62828;
+padding:20px;
+text-align:center;
+}
+
+nav ul{
+list-style:none;
+padding:0;
+}
+
+nav li{
+display:inline;
+margin:0 15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero img{
+width:100%;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+.legends{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#222;
+padding:20px;
+width:200px;
+}
+
+.card img{
+width:100%;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+}
